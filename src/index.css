@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  ::selection {
+    @apply bg-secondary-container text-on-secondary-container;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-br from-primary to-primary-container bg-clip-text text-transparent;
+  }
+
+  .glass {
+    @apply bg-surface/70 backdrop-blur-xl border border-white/20;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #c44b08, #e0621e);
+    @apply text-white px-8 py-4 rounded-xl font-bold text-lg
+      shadow-ambient transition-all duration-200
+      hover:shadow-ambient-lg hover:scale-[1.02]
+      active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply bg-surface-container-high text-primary-container px-8 py-4 rounded-xl
+      font-bold text-lg transition-all duration-200
+      hover:bg-surface-container-highest active:scale-[0.98];
+  }
+
+  /* Infinite scroll animation for testimonials */
+  .animate-scroll {
+    animation: scroll 30s linear infinite;
+  }
+
+  .animate-scroll-reverse {
+    animation: scroll 30s linear infinite reverse;
+  }
+
+  .pause-animation {
+    animation-play-state: paused;
+  }
+}

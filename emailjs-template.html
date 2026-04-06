@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nouvelle demande de devis</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f2f3ff;font-family:Inter,Arial,sans-serif;">
+
+  <table width="100%" cellpadding="0" cellspacing="0" style="background-color:#f2f3ff;padding:40px 0;">
+    <tr>
+      <td align="center">
+        <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border-radius:16px;overflow:hidden;box-shadow:0 8px 32px rgba(19,27,46,0.08);">
+
+          <!-- Header -->
+          <tr>
+            <td style="background:linear-gradient(135deg,#0037b0,#1d4ed8);padding:36px 40px;">
+              <p style="margin:0 0 4px 0;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.7);">
+                Artisan BTP · Pont-Audemer
+              </p>
+              <h1 style="margin:0;font-size:24px;font-weight:900;color:#ffffff;letter-spacing:-0.02em;">
+                LE GALL ERIC
+              </h1>
+            </td>
+          </tr>
+
+          <!-- Alert banner -->
+          <tr>
+            <td style="background:#dae2fd;padding:14px 40px;">
+              <p style="margin:0;font-size:13px;font-weight:700;color:#0037b0;text-transform:uppercase;letter-spacing:0.08em;">
+                🔔 Nouvelle demande de devis reçue
+              </p>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding:40px;">
+
+              <p style="margin:0 0 24px 0;font-size:16px;color:#434655;line-height:1.6;">
+                Bonjour Eric,<br/>
+                Un client vient de soumettre une demande de devis via votre site.
+                Voici les informations transmises :
+              </p>
+
+              <!-- Info cards -->
+              <table width="100%" cellpadding="0" cellspacing="0">
+
+                <tr>
+                  <td style="padding:0 0 12px 0;">
+                    <table width="100%" cellpadding="0" cellspacing="0"
+                      style="background:#f2f3ff;border-radius:10px;padding:16px 20px;">
+                      <tr>
+                        <td>
+                          <p style="margin:0 0 2px 0;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#747686;">Nom</p>
+                          <p style="margin:0;font-size:16px;font-weight:700;color:#131b2e;">{{from_name}}</p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td style="padding:0 0 12px 0;">
+                    <table width="100%" cellpadding="0" cellspacing="0"
+                      style="background:#f2f3ff;border-radius:10px;padding:16px 20px;">
+                      <tr>
+                        <td>
+                          <p style="margin:0 0 2px 0;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#747686;">Email</p>
+                          <p style="margin:0;font-size:16px;font-weight:700;color:#0037b0;">
+                            <a href="mailto:{{from_email}}" style="color:#0037b0;text-decoration:none;">{{from_email}}</a>
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td style="padding:0 0 12px 0;">
+                    <table width="100%" cellpadding="0" cellspacing="0"
+                      style="background:#f2f3ff;border-radius:10px;padding:16px 20px;">
+                      <tr>
+                        <td>
+                          <p style="margin:0 0 2px 0;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#747686;">Téléphone</p>
+                          <p style="margin:0;font-size:16px;font-weight:700;color:#0037b0;">
+                            <a href="tel:{{phone}}" style="color:#0037b0;text-decoration:none;">{{phone}}</a>
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td style="padding:0 0 12px 0;">
+                    <table width="100%" cellpadding="0" cellspacing="0"
+                      style="background:#dae2fd;border-radius:10px;padding:16px 20px;">
+                      <tr>
+                        <td>
+                          <p style="margin:0 0 2px 0;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#0037b0;">Type de projet</p>
+                          <p style="margin:0;font-size:16px;font-weight:800;color:#0037b0;">{{project_type}}</p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td style="padding:0 0 0 0;">
+                    <table width="100%" cellpadding="0" cellspacing="0"
+                      style="background:#f2f3ff;border-radius:10px;padding:16px 20px;">
+                      <tr>
+                        <td>
+                          <p style="margin:0 0 8px 0;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#747686;">Description du projet</p>
+                          <p style="margin:0;font-size:15px;color:#131b2e;line-height:1.7;">{{message}}</p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+              </table>
+
+              <!-- CTA button -->
+              <table width="100%" cellpadding="0" cellspacing="0" style="margin-top:32px;">
+                <tr>
+                  <td align="center">
+                    <a href="mailto:{{from_email}}"
+                      style="display:inline-block;background:linear-gradient(135deg,#0037b0,#1d4ed8);
+                        color:#ffffff;font-size:15px;font-weight:700;text-decoration:none;
+                        padding:14px 32px;border-radius:10px;letter-spacing:0.01em;">
+                      Répondre à {{from_name}} →
+                    </a>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background:#f2f3ff;padding:24px 40px;border-top:1px solid #dae2fd;">
+              <p style="margin:0;font-size:12px;color:#747686;text-align:center;line-height:1.6;">
+                Email généré automatiquement depuis le formulaire de contact de votre site.<br/>
+                <strong style="color:#131b2e;">Le Gall Eric</strong> · Artisan BTP · Pont-Audemer, Normandie
+              </p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
